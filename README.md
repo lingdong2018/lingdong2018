@@ -1,4 +1,4 @@
-# Hi, I'm Tom 👋
+# Hi, I'm LingDong 👋
 
 **Software Tester | Server Testing | Test Automation**
 
