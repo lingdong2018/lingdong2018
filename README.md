@@ -30,8 +30,8 @@ A runnable Pytest framework for backend/API testing with:
   defect analysis, test reporting
 - **Automation:** Python, Pytest, Shell, Linux
 - **Engineering:** Git, GitHub Actions, CI, data-driven test design
-- **Current focus:** AI-assisted testing workflows and German language
-  learning (preparing for Goethe A2)
+- **Current focus:** AI-assisted testing workflows and test automation
+  engineering
 
 ## How I work
 
